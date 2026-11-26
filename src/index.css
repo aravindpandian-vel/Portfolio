@@ -1,0 +1,167 @@
+
+/* ========================================
+   ELECTRIC COBALT — GLOBAL DESIGN SYSTEM
+   ======================================== */
+
+/* Locally installed typography */
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+@import "@fontsource/inter/800.css";
+
+@import "@fontsource/jetbrains-mono/400.css";
+@import "@fontsource/jetbrains-mono/500.css";
+@import "@fontsource/jetbrains-mono/600.css";
+
+/* 1. Design tokens */
+:root {
+  /* Brand colours */
+  --color-cobalt: #2A3BF5;
+  --color-snow: #F6F4EE;
+  --color-lime: #D6FF3D;
+
+  /* Dark surfaces */
+  --color-background: #090B18;
+  --color-surface: #11152B;
+  --color-card: #191E38;
+  --color-border: #30385C;
+
+  /* Text colours */
+  --color-text-primary: #F6F4EE;
+  --color-text-secondary: #A8AEC5;
+
+  /* Typography */
+  --font-primary: "Inter", sans-serif;
+  --font-technical: "JetBrains Mono", monospace;
+
+  /* Layout */
+  --container-width: 1200px;
+  --section-spacing: 100px;
+
+  /* Shape */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+}
+
+/* 2. Universal reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 3. HTML foundation */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+  font-size: 16px;
+}
+
+/* 4. Body foundation */
+body {
+  min-width: 320px;
+  min-height: 100vh;
+
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+
+  font-family: var(--font-primary);
+  font-weight: 400;
+  line-height: 1.6;
+
+  overflow-x: hidden;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 5. Root application */
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* 6. Typography defaults */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-primary);
+  color: var(--color-text-primary);
+  line-height: 1.15;
+}
+
+p {
+  color: var(--color-text-secondary);
+}
+
+code,
+pre,
+.font-technical {
+  font-family: var(--font-technical);
+}
+
+/* 7. Links */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* 8. Buttons */
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* 9. Images */
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* 10. Text selection */
+::selection {
+  background: var(--color-cobalt);
+  color: #FFFFFF;
+}
+
+/* 11. Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-cobalt);
+}
+
+/* 12. Accessibility */
+:focus-visible {
+  outline: 2px solid var(--color-lime);
+  outline-offset: 3px;
+}
+
+/* 13. Responsive foundation */
+@media (max-width: 768px) {
+  :root {
+    --section-spacing: 72px;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --section-spacing: 56px;
+  }
+}
